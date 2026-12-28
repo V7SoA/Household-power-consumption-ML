@@ -1,3 +1,4 @@
+
 # Household Power Consumption Prediction
 
 This project predicts `Global_active_power` (kW) with the ten required
@@ -93,3 +94,7 @@ main.py
 requirements.txt
 setup.py
 ```
+=======
+# Household-power-consumption-ML
+Household electricity consumption prediction using regression and classification algorithms.
+
